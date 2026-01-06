@@ -7,7 +7,7 @@
 {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 25px;
     flex-direction: column;
     justify-content: center;
     align-content: center;
@@ -30,7 +30,7 @@
     width: 1200px;
     height: 50px;
     /* border: 1px brown solid; */
-    border:solid rgb(61, 137, 36) 3px;
+    border:solid rgb(190, 190, 190) 3px;
     border-radius: 7px;
 
 }
@@ -45,7 +45,8 @@
     display: flex;
     flex-direction: column;
     /* border: 2px solid black; */
-    box-shadow: 0px 0px 8px 2px black;
+    color: white;
+    box-shadow: 0px 0px 8px 2px rgb(118, 37, 37);
     border-radius: 10px;
     justify-content: center;
     align-content: center;
@@ -54,6 +55,7 @@
     text-align: center;
     margin: 20px;
     transition: all 1s;
+    cursor: pointer;
 }
 .card .img{
     
